@@ -2,7 +2,7 @@
 
 东方凭依华（Antinomy of Common Flowers / th155，1.21b）的**回滚联机 + 平衡改造版**。
 
-只需要**两个文件**，不需要 `Netcode.dll`、`th155r.exe`、`netcode.ini`，也不需要任何插件脚本。
+整个 Mod 就是下面两个文件。
 
 | 文件 | 大小 | 作用 |
 |---|---|---|
@@ -96,4 +96,3 @@ certutil -hashfile th155b.pak SHA256
 
 - 本仓库只提供修改后的启动器与归档文件，**不提供游戏本体**。
 - 游戏本体资源版权归 Twilight Frontier 所有，请自行持有正版游戏。
-- 早期版本的 `Netcode.dll` / `th155r.exe` / `netcode.ini` 已不再需要，相关说明见 [CHANGES.md](CHANGES.md) 末尾的迁移说明。
