@@ -200,11 +200,12 @@ header::before{
   background: linear-gradient(90deg, rgba(77,141,255,.18) 0%, transparent 100%);
   transform: translateX(4px);
 }
-.hero-lines .line-item:nth-child(1){border-left-color:var(--gold);}
-.hero-lines .line-item:nth-child(2){border-left-color:var(--red);}
-.hero-lines .line-item:nth-child(3){border-left-color:var(--cyan);}
-.hero-lines .line-item:nth-child(4){border-left-color:var(--green);}
-.hero-lines .line-item:nth-child(5){border-left-color:var(--orange);}
+.hero-lines .line-item:nth-child(1){border-left-color:var(--blue);}
+.hero-lines .line-item:nth-child(2){border-left-color:var(--gold);}
+.hero-lines .line-item:nth-child(3){border-left-color:var(--red);}
+.hero-lines .line-item:nth-child(4){border-left-color:var(--cyan);}
+.hero-lines .line-item:nth-child(5){border-left-color:var(--green);}
+.hero-lines .line-item:nth-child(6){border-left-color:var(--orange);}
 .hero-lines i{width:6px;height:6px;flex:none;border-radius:50%;}
 .hero-lines div{color:#dfe3f2;font-size:13.5px;font-weight:600;letter-spacing:.02em;}
 
@@ -606,11 +607,6 @@ footer .fine b{color:#aab3d7}
         </div>
         <h3>接上原版 NETWORK 的回滚联机</h3>
         <p>从标题菜单进入 <b>NETWORK</b> 即可开房、加入、选主从角色与符卡、选场地并开打。战斗会预测远端输入，收到不同输入时恢复快照并重算；带自适应输入缓冲与缺帧补发，回滚后按顺序重放起手、命中、扣血与特效。</p>
-        <div class="feature-spec">
-          <span>启动：<b>th155h.exe</b></span>
-          <span>入口：<b>NETWORK</b></span>
-          <span>实测：<b>349 ms RTT</b></span>
-        </div>
       </article>
 
       <article class="feature-card">
@@ -885,7 +881,6 @@ certutil -hashfile th155b.pak SHA256</pre>
         <div class="no">04 / NETWORK</div>
         <h3>联机开打</h3>
         <p>从标题菜单进入 <b>NETWORK</b>，开房或加入。双方使用同一份 <b>th155h.exe</b> 与同一份 <b>th155b.pak</b>；不一致会在开局前后掉同步。</p>
-        <div class="flw">标题菜单<br>→ NETWORK<br><span style="opacity:.8">双方版本一致</span></div>
       </div>
     </div>
     </div>
