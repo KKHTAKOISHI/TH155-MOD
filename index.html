@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TH155-MOD</title>
-<meta name="description" content="东方凭依华（AoCF）平衡改造版 pak，含练习模式帧数条与录像 5 秒快进快退。替换 th155b.pak 等文件，不改 exe、不动原版资源。">
+<meta name="description" content="东方凭依华（AoCF）回滚联机 + 平衡改造版，只需两个文件：th155h.exe 启动器（内置回滚联机、训练帧数条、录像接管与跳转、跳过胜利演出）与 th155b.pak 平衡包。不改原版 exe、不动 th155.pak。">
 <link rel="icon" href="https://kkhhtahk.oss-cn-hongkong.aliyuncs.com/logo-%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8E.png">
 <style>
 :root{
@@ -472,6 +472,7 @@ footer .fine b{color:#aab3d7}
       <a href="#gameplay"><span class="i">02</span> 实机演示</a>
       <a href="#characters"><span class="i">03</span> 角色改动</a>
       <a href="#install"><span class="i">04</span> 安装 / 联机</a>
+      <a href="#usage"><span class="i">05</span> 使用说明</a>
       <a class="ext" href="https://github.com/KKHTAKOISHI/TH155-MOD">GitHub ↗</a>
     </div>
   </div>
@@ -481,21 +482,19 @@ footer .fine b{color:#aab3d7}
   <!-- 左侧：Logo + 下载按钮 -->
   <div class="hero-main">
     <img class="logo-hero" src="https://kkhhtahk.oss-cn-hongkong.aliyuncs.com/logo-%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8E.png" alt="东方凭依华 标题 LOGO">
-    <p class="tagline"><span class="tagline-en">BALANCE PATCH</span></p>
+    <p class="tagline"><span class="tagline-en">ROLLBACK NETPLAY + BALANCE PATCH</span></p>
 
     <div class="cta">
-      <a class="btn primary" href="https://kkhhtahk.oss-cn-hongkong.aliyuncs.com/th155b.pak"><i class="btnmark"></i>下载 th155b.pak <span style="opacity:.85;font-weight:600;margin-left:4px;">91.8 MB</span></a>
+      <a class="btn primary" href="https://kkhhtahk.oss-cn-hongkong.aliyuncs.com/th155h.exe"><i class="btnmark"></i>下载 th155h.exe <span style="opacity:.85;font-weight:600;margin-left:4px;">2.9 MB</span></a>
     </div>
     <div class="cta cta-mini">
-      <a class="btn" href="https://kkhhtahk.oss-cn-hongkong.aliyuncs.com/netcode.ini">netcode.ini</a>
-      <a class="btn" href="https://kkhhtahk.oss-cn-hongkong.aliyuncs.com/Netcode.dll">Netcode.dll</a>
-      <a class="btn" href="https://kkhhtahk.oss-cn-hongkong.aliyuncs.com/th155r.exe">th155r.exe</a>
+      <a class="btn" href="https://kkhhtahk.oss-cn-hongkong.aliyuncs.com/th155b.pak">th155b.pak <span style="opacity:.7;font-weight:600;margin-left:4px;">91.8 MB</span></a>
       <a class="btn" href="https://github.com/KKHTAKOISHI/TH155-MOD/releases/tag/pak-files">GitHub 原始发布页</a>
     </div>
     <div class="caps">
       <span class="cap">v 1.21b</span>
-      <span class="cap gold">91.8 MB</span>
-      <span class="cap">联机兼容</span>
+      <span class="cap gold">2 个文件</span>
+      <span class="cap">回滚联机</span>
     </div>
   </div>
 
@@ -512,18 +511,18 @@ footer .fine b{color:#aab3d7}
         <div class="panel-row">
           <div>
             <div class="k">PACKAGE</div>
-            <div class="v">th155b.pak</div>
+            <div class="v">th155h.exe + th155b.pak</div>
           </div>
           <div style="text-align:right">
             <div class="k">SIZE</div>
-            <div class="v highlight">91.8 MB</div>
+            <div class="v highlight">2.9 + 91.8 MB</div>
           </div>
         </div>
 
         <div class="panel-row">
           <div>
             <div class="k">SYSTEM</div>
-            <div class="v">五项重点改动</div>
+            <div class="v">回滚联机 + 练习工具</div>
           </div>
           <div style="text-align:right">
             <div class="k">CHARACTERS</div>
@@ -535,11 +534,12 @@ footer .fine b{color:#aab3d7}
 
     <!-- 2. 独立的改动点列表（放下面） -->
     <div class="hero-lines">
+      <div class="line-item"><i style="background:var(--blue);box-shadow:0 0 10px var(--blue);"></i>回滚联机：预测远端输入，收到不同输入后恢复快照重算</div>
       <div class="line-item"><i style="background:var(--gold);box-shadow:0 0 10px var(--gold);"></i>伤害修正改为固定值，打康固定 ×1.2</div>
       <div class="line-item"><i style="background:var(--red);box-shadow:0 0 10px var(--red);"></i>投技统一 1100，拆投窗口缩短至 9 帧</div>
       <div class="line-item"><i style="background:var(--cyan);box-shadow:0 0 10px var(--cyan);"></i>LW 可取消 A / B / C 系后摇</div>
-      <div class="line-item"><i style="background:var(--green);box-shadow:0 0 10px var(--green);"></i>练习模式新增打防帧数表（显示硬直差）</div>
-      <div class="line-item"><i style="background:var(--orange);box-shadow:0 0 10px var(--orange);"></i>录像回放支持 ← 快退 / → 快进 5 秒</div>
+      <div class="line-item"><i style="background:var(--green);box-shadow:0 0 10px var(--green);"></i>练习帧数条：P1 / P2 双轨，显示发生 / 全体 / 硬直差</div>
+      <div class="line-item"><i style="background:var(--orange);box-shadow:0 0 10px var(--orange);"></i>录像接管：暂停 / 逐帧 / 接管 P1·P2 / 从接管点重试</div>
     </div>
   </div>
 </header>
@@ -550,7 +550,7 @@ footer .fine b{color:#aab3d7}
       <div>
         <div class="head"><span class="no">01 / HIGHLIGHTS</span><span class="bar"></span></div>
         <h2>重点改动</h2>
-        <p class="lead">三项系统级调整（伤害修正、投技判定、LW 接入规则），另加练习模式打防帧数表与录像回放快退 / 快进。</p>
+        <p class="lead">三项系统级调整（伤害修正、投技判定、LW 接入规则）随 <b>th155b.pak</b> 生效；回滚联机、练习帧数条、录像接管与跳过胜利演出由 <b>th155h.exe</b> 提供。两个文件配套使用，联机时双方必须完全一致。</p>
       </div>
     </div>
 
@@ -601,13 +601,28 @@ footer .fine b{color:#aab3d7}
 
       <article class="feature-card">
         <div class="feature-top">
+          <span class="feature-k">ROLLBACK NETPLAY</span>
+          <span class="feature-no">联机</span>
+        </div>
+        <h3>接上原版 NETWORK 的回滚联机</h3>
+        <p>从标题菜单进入 <b>NETWORK</b> 即可开房、加入、选主从角色与符卡、选场地并开打。战斗会预测远端输入，收到不同输入时恢复快照并重算；带自适应输入缓冲与缺帧补发，回滚后按顺序重放起手、命中、扣血与特效。</p>
+        <div class="feature-spec">
+          <span>启动：<b>th155h.exe</b></span>
+          <span>入口：<b>NETWORK</b></span>
+          <span>实测：<b>349 ms RTT</b></span>
+        </div>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-top">
           <span class="feature-k">PRACTICE MODE</span>
           <span class="feature-no">练习</span>
         </div>
         <h3>练习模式显示打防帧数表</h3>
-        <p>练习模式中显示<b>两条</b>帧数条：P1（上，绿=发生 / 红=持续 / 蓝=后摇）与 P2（下，灰=命中前 / 紫=打防硬直），两条从同一起点逐帧同步。</p>
+        <p>练习模式自动显示<b>两条</b>帧数条：上 P1、下 P2，逐帧同步。黄=发生、红=攻击判定、粉=收招 / 命中 / 打防硬直、灰=命中停顿（双方冻结，不计入招式帧数），并实时显示发生 / 全体 / 硬直差。</p>
         <div class="feature-spec">
-          <span>硬直差：<b>显示</b></span>
+          <span>轨道：<b>P1 + P2</b></span>
+          <span>硬直差：<b>实时</b></span>
           <span>淡出：<b>240 帧</b></span>
         </div>
       </article>
@@ -618,11 +633,12 @@ footer .fine b{color:#aab3d7}
           <span class="feature-no">录像</span>
         </div>
         <h3>录像回放支持 5 秒快退 / 快进</h3>
-        <p>回放中把方向推到最右 <kbd>→</kbd> 快进 5 秒、推到最左 <kbd>←</kbd> 快退 5 秒。<b>快进是瞬时的</b>；<b>快退要从第 0 帧重算</b>，因此越靠录像后段越慢（会有短暂卡顿）。跳转期间产生的命中特效会自动清理，画面保持干净。</p>
+        <p>方向推到 <kbd>←</kbd> / <kbd>→</kbd> 快退 / 快进 5 秒。<kbd>F2</kbd> 暂停或继续，暂停时 <kbd>F1</kbd> / <kbd>F3</kbd> 后退 / 前进一帧，<kbd>F5</kbd> / <kbd>F6</kbd> 接管 P1 / P2，<kbd>F7</kbd> 从接管点重试，<kbd>F8</kbd> 回到原录像。</p>
+        <p style="margin-top:6px;font-size:11px;opacity:.85;"><b>快进是瞬时的</b>；<b>快退要从第 0 帧重算</b>，越靠录像后段越慢，补算期间保留当前画面。接管与逐帧适用于本地双人对战录像。</p>
         <div class="feature-spec">
-          <span>快退：<b>←</b></span>
-          <span>快进：<b>→</b></span>
-          <span>步长：<b>5 秒</b></span>
+          <span>快退：<b>← 5 秒</b></span>
+          <span>快进：<b>→ 5 秒</b></span>
+          <span>接管：<b>F5 / F6</b></span>
         </div>
       </article>
     </div>
@@ -803,37 +819,74 @@ footer .fine b{color:#aab3d7}
         <div class="no">01 / BACK UP</div>
         <h3>备份原文件</h3>
         <p>先把游戏目录里的原文件改名，方便随时还原。</p>
-        <div class="flw">th155b.pak / netcode.ini<br>Netcode.dll / th155r.exe<br>&nbsp;&nbsp;↓ 备份<br>*.bak</div>
+        <div class="flw">th155b.pak<br>&nbsp;&nbsp;↓ 备份<br>th155b.pak.bak<br><span style="opacity:.8">th155.pak 保持原版不动</span></div>
       </div>
       <div class="step">
         <div class="no">02 / REPLACE</div>
         <h3>下载并替换</h3>
-        <p>下载后放进游戏目录，覆盖原来的同名文件。</p>
-        <p style="margin-top:6px;font-size:11px;opacity:.85;">只替换 <b>th155b.pak</b> 也能正常运行（练习模式已修，不会闪退）；但<b>帧数条与录像快进快退</b>需要配套的 <b>Netcode.dll</b>。</p>
-        <div class="flw">th155b.pak + netcode.ini<br>+ Netcode.dll + th155r.exe<br><span style="color:var(--gold)">覆盖 → 游戏目录</span></div>
+        <p>把两个文件放进游戏目录（与 th155.exe 同级），双击 <b>th155h.exe</b> 启动。</p>
+        <p style="margin-top:6px;font-size:11px;opacity:.85;">首次启动会在游戏目录下生成 <b>.th155h\</b> 缓存，那是启动器自己解出来的，不要手动改。换版本时先删掉整个 <b>.th155h\</b> 再放新的 exe。</p>
+        <div class="flw">th155h.exe<br>th155b.pak<br><span style="color:var(--gold)">放进游戏目录</span></div>
       </div>
       <div class="step">
         <div class="no">03 / VERIFY</div>
         <h3>联机前核对</h3>
-        <p>双方必须使用完全一致的 <b>pak 与 Netcode.dll</b>。大小相同不足以保证一致，请比对 SHA256：</p>
-        <pre>certutil -hashfile th155b.pak SHA256
-certutil -hashfile Netcode.dll SHA256</pre>
+        <p>双方必须使用完全一致的 <b>th155h.exe 与 th155b.pak</b>。大小相同不足以保证一致，请比对 SHA256：</p>
+        <pre>certutil -hashfile th155h.exe SHA256
+certutil -hashfile th155b.pak SHA256</pre>
       </div>
     </div>
 
     <div class="hash">
-      <div class="h">SHA256 · 应完全一致 · 96,291,705 B</div>
-      <div class="v">5bc9b4c0b733d51b65950f8da748eaa9f7fb25d7e2a21baea4a38531a878cbbc</div>
+      <div class="h">SHA256 · 应完全一致 · 3,004,928 B · th155h.exe</div>
+      <div class="v">83678b635a70b17f2cdebc762a929d508718a64d77293f30a1be32f260c1e832</div>
     </div>
 
     <div class="hash">
-      <div class="h">SHA256 · 应完全一致 · 656,896 B</div>
-      <div class="v">9d80210134c899c62c373e8113a541e4737e0ded8e900fbed0bf223b2b9cc148</div>
+      <div class="h">SHA256 · 应完全一致 · 96,291,705 B · th155b.pak</div>
+      <div class="v">cacc5ddc68385621c51a73a7956f1b82d86541c45c208a11a2e9b002f3755c4a</div>
     </div>
 
     <div class="safe">
       <div class="big">安全可还原 · th155.pak 保持原版不动</div>
-      <div class="txt"><b>th155b.pak</b> 内的改动都是 <b>等长原地替换</b>，不重打包、不改 exe；<b>Netcode.dll</b> 也做过改动（帧数条与录像跳转需要）。把备份覆盖回去即可完全恢复原版。</div>
+      <div class="txt"><b>th155b.pak</b> 内的改动都是 <b>等长原地替换</b>，不重打包、不改 exe；<b>th155h.exe</b> 是独立启动器，同样不修改 th155.exe。还原时把备份的 pak 覆盖回去、删掉 th155h.exe 与 .th155h\ 目录，即完全回到原版。</div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section id="usage" class="shell">
+  <div class="wrap two-col" style="position:relative">
+    <div class="col-head">
+    <div class="head"><span class="no">05 / USAGE</span><span class="bar"></span></div>
+    <h2>使用说明</h2>
+    </div>
+    <div class="col-body">
+    <div class="steps">
+      <div class="step">
+        <div class="no">01 / PRACTICE</div>
+        <h3>训练帧数条</h3>
+        <p>进入 <b>PRACTICE</b> 后自动显示 P1 / P2 双轨帧数条，无需额外设置，也不需要在其他地方开启。</p>
+        <div class="flw">黄 发生 · 红 判定<br>粉 收招 / 命中 / 打防<br>灰 命中停顿</div>
+      </div>
+      <div class="step">
+        <div class="no">02 / REPLAY</div>
+        <h3>录像回退与接管</h3>
+        <p><kbd>←</kbd> / <kbd>→</kbd> 快退 / 快进 5 秒；<kbd>F2</kbd> 暂停或继续；<kbd>F1</kbd> / <kbd>F3</kbd> 后退 / 前进一帧；<kbd>F5</kbd> / <kbd>F6</kbd> 接管 P1 / P2；<kbd>F7</kbd> 从接管点重试；<kbd>F8</kbd> 回到原录像。</p>
+        <div class="flw">暂停 F2<br>逐帧 F1 / F3<br>接管 F5 / F6</div>
+      </div>
+      <div class="step">
+        <div class="no">03 / LOCAL VS</div>
+        <h3>跳过胜利演出</h3>
+        <p>本地对战中，胜利动作开始后按 <kbd>Esc</kbd>：画面淡黑，直接切到下一回合或结算，再淡回来。</p>
+        <div class="flw">跳过<br><span style="color:var(--gold)">Esc</span></div>
+      </div>
+      <div class="step">
+        <div class="no">04 / NETWORK</div>
+        <h3>联机开打</h3>
+        <p>从标题菜单进入 <b>NETWORK</b>，开房或加入。双方使用同一份 <b>th155h.exe</b> 与同一份 <b>th155b.pak</b>；不一致会在开局前后掉同步。</p>
+        <div class="flw">标题菜单<br>→ NETWORK<br><span style="opacity:.8">双方版本一致</span></div>
+      </div>
     </div>
     </div>
   </div>
@@ -848,7 +901,7 @@ certutil -hashfile Netcode.dll SHA256</pre>
     </div>
     <div class="fine">
       仅用于学习研究与同人交流。<b>游戏本体资源版权归 Twilight Frontier 所有</b>，请自行持有正版游戏。<br>
-      本站不提供游戏本体，仅提供修改后的归档文件（pak）。
+      本站不提供游戏本体，仅提供修改后的启动器与归档文件（th155h.exe / th155b.pak）。
     </div>
   </div>
 </footer>
