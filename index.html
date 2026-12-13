@@ -71,7 +71,7 @@ nav .inner{max-width:1440px;min-height:var(--navh);margin:0 auto;padding:0 44px;
 nav .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;letter-spacing:.04em;white-space:nowrap;}
 nav .brand img{width:auto;height:25px;filter:drop-shadow(0 0 7px rgba(77,141,255,.45));}
 nav .menu{margin-left:auto;display:flex;align-items:center;justify-content:flex-end;gap:4px;flex-wrap:wrap;}
-nav .menu a{color:var(--dim);font-size:12.5px;font-weight:650;padding:7px 10px;border:1px solid transparent;border-radius:6px;transition:.2s;}
+nav .menu a{color:var(--dim);font-size:12.5px;font-weight:650;padding:7px 10px;border:1px solid transparent;border-radius:6px;transition:.2s;white-space:nowrap;}
 nav .menu a .i{color:var(--blue);font-size:10px;font-weight:800;}
 nav .menu a:hover{color:#fff;background:rgba(255,255,255,.035);border-color:var(--line);text-decoration:none;}
 nav .menu a.on{color:#fff;background:rgba(77,141,255,.12);border-color:var(--line2);box-shadow:0 0 12px rgba(77,141,255,.15);}
@@ -375,7 +375,7 @@ footer .fine b{color:#aab3d7}
   /* ================= 移动端加固(新增) ================= */
   img{max-width:100%}
   /* 触控目标: 顶栏链接足够大 */
-  nav .menu a{min-height:34px;display:inline-flex;align-items:center}
+  nav .menu a{min-height:34px;display:inline-flex;align-items:center;gap:4px}
   .ch summary{min-height:46px}
   .ch .row .cv b{white-space:nowrap}
   /* 长串(哈希)在窄屏可换行 */
@@ -471,11 +471,11 @@ footer .fine b{color:#aab3d7}
     <div class="brand"><img src="https://kkhhtahk.oss-cn-hongkong.aliyuncs.com/logo-%E4%B8%9C%E6%96%B9%E5%87%AD%E4%BE%9D%E5%8D%8E.png" alt="东方凭依华"> <span>TH155·MOD</span></div>
     <div class="menu">
       <a href="#highlights"><span class="i">01</span> 重点改动</a>
-      <a href="#lobby">大厅与房间</a>
-      <a href="#gameplay"><span class="i">02</span> 实机演示</a>
-      <a href="#characters"><span class="i">03</span> 角色改动</a>
-      <a href="#install"><span class="i">04</span> 安装 / 联机</a>
-      <a href="#usage"><span class="i">05</span> 使用说明</a>
+      <a href="#lobby"><span class="i">02</span> 大厅与房间</a>
+      <a href="#gameplay"><span class="i">03</span> 实机演示</a>
+      <a href="#characters"><span class="i">04</span> 角色改动</a>
+      <a href="#install"><span class="i">05</span> 安装 / 联机</a>
+      <a href="#usage"><span class="i">06</span> 使用说明</a>
       <a class="ext" href="https://github.com/KKHTAKOISHI/TH155-MOD">GitHub ↗</a>
     </div>
   </div>
@@ -646,6 +646,7 @@ footer .fine b{color:#aab3d7}
 <section id="lobby" class="shell" aria-labelledby="lobby-title">
   <div class="wrap">
     <div class="col-head">
+      <div class="head"><span class="no">02 / LOBBY</span><span class="bar"></span></div>
       <h2 id="lobby-title">大厅与房间</h2>
       <p class="lead">新版 TH155H 在 <b>NETWORK</b> 菜单里提供多人大厅。可以从房间列表找人约战，也可以开自己的房间等朋友加入。</p>
     </div>
@@ -669,7 +670,7 @@ footer .fine b{color:#aab3d7}
 <section id="gameplay" class="shell">
   <div class="wrap two-col">
     <div class="col-head">
-    <div class="head"><span class="no">02 / GAMEPLAY</span><span class="bar"></span></div>
+    <div class="head"><span class="no">03 / GAMEPLAY</span><span class="bar"></span></div>
     <h2>实机演示</h2>
     
     </div>
@@ -694,7 +695,7 @@ footer .fine b{color:#aab3d7}
   <div class="wrap two-col" style="position:relative">
     <img class="deco-r" src="assets/game-ui/deco-4.png" alt="">
     <div class="col-head">
-    <div class="head"><span class="no">03 / CHARACTERS</span><span class="bar"></span></div>
+    <div class="head"><span class="no">04 / CHARACTERS</span><span class="bar"></span></div>
     <h2>角色改动</h2>
     
     </div>
@@ -828,7 +829,7 @@ footer .fine b{color:#aab3d7}
   <div class="wrap two-col" style="position:relative">
     <img class="deco-l" src="assets/game-ui/deco-1.png" alt="">
     <div class="col-head">
-    <div class="head"><span class="no">04 / INSTALL</span><span class="bar"></span></div>
+    <div class="head"><span class="no">05 / INSTALL</span><span class="bar"></span></div>
     <h2>安装 / 联机</h2>
     
     </div>
@@ -878,7 +879,7 @@ certutil -hashfile th155b.pak SHA256</pre>
 <section id="usage" class="shell">
   <div class="wrap two-col" style="position:relative">
     <div class="col-head">
-    <div class="head"><span class="no">05 / USAGE</span><span class="bar"></span></div>
+    <div class="head"><span class="no">06 / USAGE</span><span class="bar"></span></div>
     <h2>使用说明</h2>
     </div>
     <div class="col-body">
